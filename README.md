@@ -6,19 +6,19 @@ ___________
 
 ## Lista de Cursos DIO ##
 
-__WEB DESING__
+__💻 WEB DESING__
 
 - [ ] HTML 
 - [ ] CSS
 - [ ] JavaScript
 
-__BANCO DE DADOS__
+__📊 BANCO DE DADOS__
 
 - [ ] SQL Specialist
 - [ ] Modelagem de Bando de Dados
 - [ ] MySQL
 
-__PROGRAMAÇÃO__
+__🧠 PROGRAMAÇÃO__
 
 - [ ] Logica de Programação
 - [x] Python Fundamentals
