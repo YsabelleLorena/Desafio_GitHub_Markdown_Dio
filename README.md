@@ -4,7 +4,7 @@
 
 ___________
 
-## Lista de Cursos DIO ##
+## 📚 Lista de Cursos DIO ##
 
 __💻 WEB DESING__
 
@@ -24,7 +24,9 @@ __🧠 PROGRAMAÇÃO__
 - [x] Python Fundamentals
 - [ ] Python BackEnd Developer
 
+## 📚 Lista de Cursos do Curso em Video ##
 
+>⭐Esse repositorio será ultilizado conforme os avanços dos estudos
 
 
 
